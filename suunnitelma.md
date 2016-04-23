@@ -1,4 +1,4 @@
-# Projektisuunitelma
+# Projektisuunnitelma
 
 * Ryhmä koostuu vain yhdestä jäsenestä: Eppu Heilimo
 * Projektiin on varattu n. 55h, lisäksi aikaa käytetään myös suunnitteluun hieman lyhyempi aika
