@@ -7,5 +7,5 @@ Welcome to the SimpleForum wiki!
 | [Luonnos](luonnos) | Luonnos sovelluksesta, tehty Ninja mockilla |
 | [Uml](uml) | Uml-kaaviot sovelluksesta |
 | [Tietokanta](tietokanta) | Tietokannan tiedot |
-| [Suunnitelma](suunitelma) | Projektisuunnitelma |
+| [Suunnitelma](suunnitelma) | Projektisuunnitelma |
 | [Arkkitehtuurin kuvaus](kuvaus) | Kokonaisarkkitehtuurin kuvaus |
