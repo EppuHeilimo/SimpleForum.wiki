@@ -1,4 +1,4 @@
-Welcome to the SimpleForum wiki!
+SimpleForum projekti wiki
 
 
 | Document | Description |
