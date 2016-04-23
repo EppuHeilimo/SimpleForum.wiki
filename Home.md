@@ -11,4 +11,4 @@ SimpleForum projekti wiki
 | [Arkkitehtuurin kuvaus](kuvaus) | Kokonaisarkkitehtuurin kuvaus |
 | [Loppu raportti / dokumentaatio](raportti) | Mitä tehtiin, miten onnistui |
 
-[Zip lataus linkki](http://student.labranet.jamk.fi/~H8566/SimpleForum/UML/SimpleForum.rar)
+[Zip lataus linkki](http://student.labranet.jamk.fi/~H8566/SimpleForum/SimpleForum.rar)
