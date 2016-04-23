@@ -9,3 +9,4 @@ Welcome to the SimpleForum wiki!
 | [Tietokanta](tietokanta) | Tietokannan tiedot |
 | [Suunnitelma](suunnitelma) | Projektisuunnitelma |
 | [Arkkitehtuurin kuvaus](kuvaus) | Kokonaisarkkitehtuurin kuvaus |
+| [Loppu raportti / dokumentaatio](raportti) | Mitä tehtiin, miten onnistui |
