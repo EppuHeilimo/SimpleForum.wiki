@@ -1,0 +1,4 @@
+# UML kaaviot
+
+## Use-case
+![Use-case](http://student.labranet.jamk.fi/~H8566/SimpleForum/UML/Use%20case.png)
