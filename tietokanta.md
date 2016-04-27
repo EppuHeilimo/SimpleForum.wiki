@@ -3,7 +3,7 @@ Kaavio on tehty tietokannat -kurssilla, kuten on myös itse tietokanta, joten ka
 ![ER](http://student.labranet.jamk.fi/~H8566/SimpleForum/Tietokanta%20ER/Forum%20ER.png)
 
 # Tietokannan luontilauseet
-`Create table Board
+   `Create table Board
 (
   ID int AUTO_INCREMENT not null,
   BoardName nvarchar(30) not null,
