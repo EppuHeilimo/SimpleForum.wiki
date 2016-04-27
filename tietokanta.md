@@ -3,15 +3,15 @@ Kaavio on tehty tietokannat -kurssilla, kuten on myös itse tietokanta, joten ka
 ![ER](http://student.labranet.jamk.fi/~H8566/SimpleForum/Tietokanta%20ER/Forum%20ER.png)
 
 # Tietokannan luontilauseet
-     `Create table Board
-(
-  ID int AUTO_INCREMENT not null,
-  BoardName nvarchar(30) not null,
-  BoardDescription nvarchar(255) not null, 
-  
-  constraint PK_board_key primary key (id),
-  constraint UQ_board_name unique (BoardName)
-);
+     Create table Board
+     (
+    ID int AUTO_INCREMENT not null,
+    BoardName nvarchar(30) not null,
+    BoardDescription nvarchar(255) not null, 
+     
+    constraint PK_board_key primary key (id),
+    constraint UQ_board_name unique (BoardName)
+    );
 
 -- drop table dbo.siviilisaaty;
 
