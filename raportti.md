@@ -1,45 +1,27 @@
 # Simple Forum
  **Tekijät: Eppu Heilimo**   
  **27.4.2016**   
- **WWW-Palvelinohjelmointi (iim50300) Harjoitustyö**   
- **Loppu dokumentaatio**   
+ **WWW-Palvelinohjelmointi (iim50300) Harjoitustyö**    
 
 ### Sisältö
 * **1. Johdanto**
-* **2. Asennus**
-  * 2.1. Järjestelmävaatimukset
-  * 2.2 Huomioitavaa
-* **3. SimpleChat**
-  * 3.1. Ominaisuudet
-  * 3.2. Tulevaisuuden ominaisuudet
-  * 3.3 Kuvia
+* **2. Käytännön totetutus**
+* **3. Ajankäyttö**
 * **4. Ongelmat, bugit ja jatkokehitys**
     * 3.1.1. Ongelmat
     * 3.1.2. Bugit
     * 3.1.3. Jatkokehitys
-* **5. Ajankäyttö**
 * **6. Analyysi**
 * **7. Itsearviointi**
 
 ***
 
 ## 1. Johdanto
-SimpleChat on Windows-ohjelmointi kurssilla tehty harjoitustyö. SimpleChat on WPF:ää käyttäen luotu teksti chatti ohjelma, jolla voidaan lähettää viestejä kahden tai useamman käyttäjän kesken.
+SimpleForum on WWW-palvelinohjelmointi kurssilla tehty harjoitustyö. Ohjelma on yksinkertaiselle keskustelupalstalle tarkoitettu palvelin rajapinta. Projekti siis ei sisällä laajaa frontend ohjelmointia. SimpleForum sisältää välineet yksinkertaisen keskustelupalstan palvelinpuolen luomiseen. 
 
-## 2. Asennus
-### 2.1 Järjestelmävaatimukset
-SimpleChat vaatii internet yhteyden yhdistääkseen valitulle palvelimelle, jos palvelin ei sijaitse lähiverkossa tai localhostissa. SimpleChat on toteutettu WPF:ää käyttäen, joten ohjelma vaatii Microsoft windows -käyttöjärjestelmän ja .net Frameworkin. 
-
-### 2.2 Huomioitavaa
-SimpleChat ohjelma sisältää palvelimen luomisen, mutta palvelimen pyörittäminen vaatii portin avausta (Port forwarding), jotta toiset käyttäjät voivat yhdistäytyä palvelimeen. Portin avaukseen ohjeet löytyy sivustolta: http://portforward.com/ . Avaus on erilainen jokaisella reitittimellä, joten ohjeita ei lisätä tähän dokumenttiin erikseen. 
-
-## 3. SimpleChat
+## 2. SimpleForum
 ### 3.1 Ominaisuudet
-SimpleChat ohjelma mahdollistaa oman kanavan avaamisen. Kanavan avaus tapahtuu painamalla + nappia välilehtien vieressä (Katso Kuva 1). ConnectWindow -ikkunassa on mahdollista valita portti, johon kanava halutaan avata (tämä portti pitää olla avattu TCP yhteyksille, katso kuva 2). Käyttäjän painaessa "New Server" nappia,  ohjelma avaa käyttäjän ipv4 osoitteeseen valittuun porttiin TCP kuuntelu säikeen, joka odottaa toisten käyttäjien yhdistämistä.   
-
-Kanavalle yhdistäminen tapahtuu samasta näppäimestä kuin kanavan luominen. Yhdistämiseen tarvitaan kanavan ipv4 osoite ja portti. "Channel name" on clientin puoleinen nimi mistä käyttäjä voi tunnistaa kyseisen kanavan. "Nickname" on nimi joka on uniikki käyttäjälle kyseisen kanavan sisällä, useita saman nimisiä käyttäjiä ei voi yhdistää samaan kanavaan. Käyttäjän painaessa "Connect" -nappia ohjelma yrittää lähettää valitulle kanavalle paketin joka sisältää käyttäjän nimen. Jos yhdistys onnistuu, kanava tiedottaa kaikille käyttäjille käyttäjän yhdistymisestä. Ohjelma avaa uuden säikeen odottamaan viestejä palvelimen puolelta. 
-
-Käyttäjä voi lähettää kanavalle viestejä jotka palvelin lähettää kaikille käyttäjille, jotka ovat yhdistäneet kanavalle (katso kuva 3). Käyttäjä voi poistua kanavalta kirjoittamalla /quit, /disconnect tai /exit jolloin palvelin poistaa käyttäjän listoiltaan ja ilmoittaa muille käyttäjille poistumisesta. Poistumisesta ilmoitetaan myös jos "Close event" käsitellään. (Katso kuva 4)
+SimpleForum on tehty puoliksi olio-ohjelmointia hyödyntäen, mutta se sisältää myös yksinkertaisia julkisia funktioita. Koska projekti on harjoitustyö se on ohjelmoitu erilaisia keinoja testaten. Ohjelman uml-kaaviot löytää [täältä.](https://github.com/EppuHeilimo/SimpleForum/wiki/uml) SimpleForumin tiedontallennus tapahtuu MySQL-tietokantaa käyttäen. Tietokanta sijaitsee JAMKin (JAMK university of applied sciences) labranet palvelimella. Arkkitehtuurista lisää [täällä](https://github.com/EppuHeilimo/SimpleForum/wiki/kuvaus) ja tietokannan ER kaaviot löytyy [täältä.](https://github.com/EppuHeilimo/SimpleForum/wiki/tietokanta)
 
 ### 3.2 Tulevaisuuden ominaisuudet
 Ohjelmasta puuttuu useita ominaisuuksia joita ohjelmaan oli tarkoitus tehdä. Tulevaisuuden ominaisuuksia:
